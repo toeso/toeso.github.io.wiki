@@ -4,4 +4,4 @@ The `index.html` file in the pages root directory serves as landing page and use
 paginate_path: /home/page:num/
 ```
 
-In order to keep navigation aligned with the above change, the `breadcrumbs.html` and `masthead.html` includes have been updated. Instead of linking to `site.baseurl/` they now link to `site.baseurl/home/`.
+In order to keep navigation aligned with the above change, the `breadcrumbs.html` and `masthead.html` includes have been updated. Instead of linking to `{{ site.baseurl }}/` they now link to `{{ site.baseurl }}/home/`.
